@@ -1,12 +1,13 @@
 {
   "product": "SouthwindBooks™",
   "installId": "",
-  "version": "2026.11.06.01",
+  "version": "2026.12.21.01",
   "notes": [
-    "About: Build ID and Activated or Activate now (installed copies)"
+    "Windows icon: the SouthwindBooks wave (public/icon.png)",
+    "Installed: start and sign-in screens fill the window (no drawn window inside it)"
   ],
-  "date": "2026-11-06T13:13:38.196Z",
-  "url": "https://github.com/ViperProDiagnostics/SOSbooking-prototype-Updates/releases/download/base-2026.11.06.01/web.zip",
-  "sha256": "9306cd8ed62a7091e277ca4d44607461a275840d345fea60bbce34a2c24d1046",
-  "size": 465062
+  "date": "2026-12-21T17:57:47.836Z",
+  "url": "https://github.com/ViperProDiagnostics/SOSbooking-prototype-Updates/releases/download/base-2026.12.21.01/web.zip",
+  "sha256": "d8222d05c48d37ae9a21422e1bcf7de55df112ff8a56c36b3320738d2226f04a",
+  "size": 485260
 }
