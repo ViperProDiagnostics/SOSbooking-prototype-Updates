@@ -1,12 +1,12 @@
 {
   "product": "SouthwindBooks™",
   "installId": "",
-  "version": "2026.12.21.02",
+  "version": "2026.12.21.03",
   "notes": [
-    "Installed: dark background behind the start and sign-in screens while the window is resized"
+    "Installed: start and sign-in screens fill the window's full height (the frame makes .desk a block)"
   ],
-  "date": "2026-12-21T18:12:45.429Z",
-  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SOSbooking-prototype-Updates/main/files/base-2026.12.21.02/web.zip",
-  "sha256": "c7e035867d0837c3e6db437651b2153adfb0d0a7c133c5918b581839b5996ccf",
-  "size": 485377
+  "date": "2026-12-21T20:17:52.316Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SOSbooking-prototype-Updates/HEAD/files/base-2026.12.21.03/web.zip",
+  "sha256": "24104417411450b867b38727513de1176e3778223047c4c6a14f602549d78a34",
+  "size": 485664
 }
