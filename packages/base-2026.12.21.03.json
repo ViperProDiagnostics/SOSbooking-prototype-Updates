@@ -1,0 +1,12 @@
+{
+  "product": "SouthwindBooks™",
+  "line": "base",
+  "version": "2026.12.21.03",
+  "notes": [
+    "Installed: start and sign-in screens fill the window's full height (the frame makes .desk a block)"
+  ],
+  "date": "2026-12-21T20:17:49.801Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SOSbooking-prototype-Updates/HEAD/files/base-2026.12.21.03/web.zip",
+  "sha256": "24104417411450b867b38727513de1176e3778223047c4c6a14f602549d78a34",
+  "size": 485664
+}
