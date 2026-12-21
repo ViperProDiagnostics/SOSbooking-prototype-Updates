@@ -1,0 +1,12 @@
+{
+  "product": "SouthwindBooks™",
+  "line": "base",
+  "version": "2026.12.21.04",
+  "notes": [
+    "Installed: Back on the sign-in screen (the drawn title bar with its back arrow is hidden there)"
+  ],
+  "date": "2026-12-21T21:15:27.624Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SOSbooking-prototype-Updates/HEAD/files/base-2026.12.21.04/web.zip",
+  "sha256": "cf57d56a7f7409ba7cfcc47c91ae96dcc63cb3a43f061c3fae7d3a65a343d0d7",
+  "size": 485821
+}
