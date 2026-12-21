@@ -1,0 +1,12 @@
+{
+  "product": "SouthwindBooks™",
+  "line": "base",
+  "version": "2026.12.21.02",
+  "notes": [
+    "Installed: dark background behind the start and sign-in screens while the window is resized"
+  ],
+  "date": "2026-12-21T18:12:43.000Z",
+  "url": "https://github.com/ViperProDiagnostics/SOSbooking-prototype-Updates/releases/download/base-2026.12.21.02/web.zip",
+  "sha256": "c7e035867d0837c3e6db437651b2153adfb0d0a7c133c5918b581839b5996ccf",
+  "size": 485377
+}
