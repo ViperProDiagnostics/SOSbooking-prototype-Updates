@@ -1,0 +1,13 @@
+{
+  "product": "SouthwindBooks™",
+  "line": "base",
+  "version": "2026.12.22.05",
+  "notes": [
+    "Print and export: File > Print or export this page (print, PDF, spreadsheet); Portal File > Export or print (time frame or dates; summary, income, expenses, close-outs; print, PDF, spreadsheet)",
+    "Menus: Home under File; File has Export this page, and (Portal) Export all income and Export all expenses"
+  ],
+  "date": "2026-12-22T19:36:45.613Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SOSbooking-prototype-Updates/HEAD/files/base-2026.12.22.05/web.zip",
+  "sha256": "d8c0060fa05c0da44dd0687ef7dfd7ac49d3859a0961748b8e7066bcbbe549a9",
+  "size": 505815
+}
