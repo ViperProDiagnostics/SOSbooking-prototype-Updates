@@ -1,0 +1,12 @@
+{
+  "product": "SouthwindBooks™",
+  "line": "base",
+  "version": "2026.12.22.04",
+  "notes": [
+    "Menus match the side menus: Portal View has Expenses and Notifications, File has Record an expense; Bookkeeping View has Notices and Users"
+  ],
+  "date": "2026-12-22T19:23:45.479Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SOSbooking-prototype-Updates/HEAD/files/base-2026.12.22.04/web.zip",
+  "sha256": "e4111fbc6103d5f4607fcc0ff55494d91187ff797d84b7298ebb3795567842f3",
+  "size": 500753
+}
