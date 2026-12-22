@@ -1,0 +1,14 @@
+{
+  "product": "SouthwindBooks™",
+  "line": "base",
+  "version": "2026.12.22.10",
+  "notes": [
+    "Portal home: deposit icon centered in its box",
+    "Portal home: Record deposit card (was Close out today); deposit and expense cards use SouthwindBooks' own icons",
+    "Nightly check: at each filing every day of the month is checked for each company; changes, re-opened days and days not closed out go in the activity log and on the Nightly collection page"
+  ],
+  "date": "2026-12-22T20:58:19.484Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SOSbooking-prototype-Updates/HEAD/files/base-2026.12.22.10/web.zip",
+  "sha256": "82ede6c8633520bbfb22c8071a393ed5d73f6df06868e454ffad26d40a6d52c0",
+  "size": 512913
+}
