@@ -1,0 +1,12 @@
+{
+  "product": "SouthwindBooks™",
+  "line": "base",
+  "version": "2026.12.22.14",
+  "notes": [
+    "Installed app: desktop and Start menu shortcuts get the SouthwindBooks icon (once per Windows login)"
+  ],
+  "date": "2026-12-22T21:40:47.895Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SOSbooking-prototype-Updates/HEAD/files/base-2026.12.22.14/web.zip",
+  "sha256": "8f557a7a79a15cdd6bd5294b9ce96c8b395ec80f821ac44f457f70dfad4d204c",
+  "size": 514599
+}
