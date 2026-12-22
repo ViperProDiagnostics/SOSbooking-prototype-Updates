@@ -1,0 +1,14 @@
+{
+  "product": "SouthwindBooks™",
+  "line": "base",
+  "version": "2026.12.22.09",
+  "notes": [
+    "Portal calendar: re-open a closed-out day (asks first); not in a month closed in the books or reconciled",
+    "Record deposits: Close out and go to … in place of Save and go to …",
+    "Money boxes show dollars when you leave them (45 becomes $45.00)"
+  ],
+  "date": "2026-12-22T20:50:40.506Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SOSbooking-prototype-Updates/HEAD/files/base-2026.12.22.09/web.zip",
+  "sha256": "ca3a7657d7a47eaab5425cb57c8b73bcf37ddc96f29ac2f1585aa656a17b6aac",
+  "size": 510532
+}
