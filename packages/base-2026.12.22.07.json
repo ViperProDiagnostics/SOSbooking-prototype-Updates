@@ -1,0 +1,12 @@
+{
+  "product": "SouthwindBooks™",
+  "line": "base",
+  "version": "2026.12.22.07",
+  "notes": [
+    "Portal expense form inside the portal (side menu, top bar), full width, receipt beside How did you pay? and Note, no After you save; receipt upload works again (it shared a name with the bank statemen"
+  ],
+  "date": "2026-12-22T20:11:54.511Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SOSbooking-prototype-Updates/HEAD/files/base-2026.12.22.07/web.zip",
+  "sha256": "811e72dc38b656bddb9468db4cb698fafe12c6904b3648c78c707b6074ec1fa5",
+  "size": 508573
+}
