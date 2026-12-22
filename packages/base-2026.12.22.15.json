@@ -1,0 +1,14 @@
+{
+  "product": "SouthwindBooks™",
+  "line": "base",
+  "version": "2026.12.22.15",
+  "notes": [
+    "Close out and go to …: the next open day after this one (not the month's first open day), none for today; the question names both days",
+    "Sign-in screen: a month close that has passed (Overdue) isn't shown; it is the office's to do",
+    "Windows installer build (added by the Viper Systems Console)"
+  ],
+  "date": "2026-12-22T22:45:18.030Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SOSbooking-prototype-Updates/HEAD/files/base-2026.12.22.15/web.zip",
+  "sha256": "f635955aa97352b45ba9e0a16991dca75de1374f49dc95691c6637950ae2f61a",
+  "size": 515303
+}
