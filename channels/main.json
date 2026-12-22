@@ -1,15 +1,12 @@
 {
   "product": "SouthwindBooks™",
   "installId": "",
-  "version": "2026.12.22.06",
+  "version": "2026.12.22.07",
   "notes": [
-    "Portal top bar: Next upload: tonight at 11:00 PM in place of Sent to the books last night",
-    "Portal: Record expenses tab and menu items open the expense form; the expense list opens from Monthly report (View expenses, for the month shown)",
-    "Portal expense: How did you pay? is a list, no Paid from, Save and record another / Save and close; menus drop Print or export this page; a button click is no longer lost when leaving a field redraws",
-    "Business setup only the first time a company signs in: Edit business information no longer marks the company as not set up (it has Cancel); companies left that way are repaired; the first shared books"
+    "Portal expense form inside the portal (side menu, top bar), full width, receipt beside How did you pay? and Note, no After you save; receipt upload works again (it shared a name with the bank statemen"
   ],
-  "date": "2026-12-22T20:05:27.782Z",
-  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SOSbooking-prototype-Updates/HEAD/files/base-2026.12.22.06/web.zip",
-  "sha256": "3da756e6d878460ddb27e869ecc06fbacb58e0663cc5d4b3aa29cc3365c2c3bc",
-  "size": 508093
+  "date": "2026-12-22T20:11:57.122Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SOSbooking-prototype-Updates/HEAD/files/base-2026.12.22.07/web.zip",
+  "sha256": "811e72dc38b656bddb9468db4cb698fafe12c6904b3648c78c707b6074ec1fa5",
+  "size": 508573
 }
