@@ -1,12 +1,14 @@
 {
   "product": "SouthwindBooks™",
   "installId": "",
-  "version": "2026.12.22.07",
+  "version": "2026.12.22.08",
   "notes": [
-    "Portal expense form inside the portal (side menu, top bar), full width, receipt beside How did you pay? and Note, no After you save; receipt upload works again (it shared a name with the bank statemen"
+    "Portal: Save options on Record deposits (Payment, For) and Record expenses (Category, How did you pay?), kept per login",
+    "Portal: Record income is called Record deposits",
+    "Expense form: amount field is a normal-size field; no Expenses over $75 need one text"
   ],
-  "date": "2026-12-22T20:11:57.122Z",
-  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SOSbooking-prototype-Updates/HEAD/files/base-2026.12.22.07/web.zip",
-  "sha256": "811e72dc38b656bddb9468db4cb698fafe12c6904b3648c78c707b6074ec1fa5",
-  "size": 508573
+  "date": "2026-12-22T20:22:34.517Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SOSbooking-prototype-Updates/HEAD/files/base-2026.12.22.08/web.zip",
+  "sha256": "bd2052f2a2dbdf27d2c11a5bd6f266d0cd50f102acd1fd0a1871e2e921df787b",
+  "size": 509640
 }
