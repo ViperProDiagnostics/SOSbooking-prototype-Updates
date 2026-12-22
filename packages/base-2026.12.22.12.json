@@ -1,0 +1,12 @@
+{
+  "product": "SouthwindBooks™",
+  "line": "base",
+  "version": "2026.12.22.12",
+  "notes": [
+    "Export or print: choosing a time frame no longer closes the window (a press on the window's background was being replayed as a click after the redraw)"
+  ],
+  "date": "2026-12-22T21:21:24.773Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SOSbooking-prototype-Updates/HEAD/files/base-2026.12.22.12/web.zip",
+  "sha256": "a94d90376ac976d382438f7f3e1a8989e90d6cab26e8a8e9313503d66eecff3a",
+  "size": 513935
+}
