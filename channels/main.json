@@ -1,15 +1,12 @@
 {
   "product": "SouthwindBooks™",
   "installId": "",
-  "version": "2026.12.22.11",
+  "version": "2026.12.22.12",
   "notes": [
-    "Books folder files (data.json, nightly.json, backups) are written one item per line so they can be read",
-    "Record deposits: no Goes to the bank as section",
-    "Status bar: Saved / Saving… / Not saved with a green, orange or red dot, following the saving as it happens; Signed in as shows the login name everywhere; N entries waiting for the next upload (filing",
-    "Filing time set by the bookkeeper is used everywhere: the nightly filing and month check run at it (12:30 AM belongs to the night before), and every screen shows it in place of a fixed 11:00 PM"
+    "Export or print: choosing a time frame no longer closes the window (a press on the window's background was being replayed as a click after the redraw)"
   ],
-  "date": "2026-12-22T21:12:25.436Z",
-  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SOSbooking-prototype-Updates/HEAD/files/base-2026.12.22.11/web.zip",
-  "sha256": "4c19678c74e2164b7ea75dd9f114014bdf84643721d6714d8d59a3056e5c0f2a",
-  "size": 513895
+  "date": "2026-12-22T21:21:27.552Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SOSbooking-prototype-Updates/HEAD/files/base-2026.12.22.12/web.zip",
+  "sha256": "a94d90376ac976d382438f7f3e1a8989e90d6cab26e8a8e9313503d66eecff3a",
+  "size": 513935
 }
