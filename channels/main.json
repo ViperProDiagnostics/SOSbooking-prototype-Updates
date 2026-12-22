@@ -1,13 +1,12 @@
 {
   "product": "SouthwindBooks™",
   "installId": "",
-  "version": "2026.12.22.02",
+  "version": "2026.12.22.03",
   "notes": [
-    "Portal: Notifications (marked items and messages, newest first) instead of Marked items; Home calendar shows only Closed out / Not closed out, no missing-days count; no instructions on Record income",
-    "Portal: expenses again (Expenses page, Record expense on Home; the expense form has no Money in switch)"
+    "Record income: For (what each payment is for: sales, services, rent, maintenance and repairs, labor and more); each goes into the books under its own income account"
   ],
-  "date": "2026-12-22T17:56:04.739Z",
-  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SOSbooking-prototype-Updates/HEAD/files/base-2026.12.22.02/web.zip",
-  "sha256": "d2fd8785c6742d6d08aa0e90d26cc834b449973c322d34daf6cd0c6a4b1bbfeb",
-  "size": 498985
+  "date": "2026-12-22T18:39:58.324Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SOSbooking-prototype-Updates/HEAD/files/base-2026.12.22.03/web.zip",
+  "sha256": "0b90302132f95368b574635f3f3d5658aa86085f3ce90d22fd4e0bb92c4f108f",
+  "size": 500369
 }
