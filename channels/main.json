@@ -1,12 +1,12 @@
 {
   "product": "SouthwindBooks™",
   "installId": "",
-  "version": "2026.12.22.13",
+  "version": "2026.12.22.14",
   "notes": [
-    "Export or print: Export button (Print when Print is chosen); PDF and spreadsheet save straight to the Windows desktop with no save window"
+    "Installed app: desktop and Start menu shortcuts get the SouthwindBooks icon (once per Windows login)"
   ],
-  "date": "2026-12-22T21:30:03.901Z",
-  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SOSbooking-prototype-Updates/HEAD/files/base-2026.12.22.13/web.zip",
-  "sha256": "b44233ececc23156aeaf6aea0b641197bb8bf3993ec000d1b9da48a6f6d3e631",
-  "size": 514424
+  "date": "2026-12-22T21:40:50.768Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SOSbooking-prototype-Updates/HEAD/files/base-2026.12.22.14/web.zip",
+  "sha256": "8f557a7a79a15cdd6bd5294b9ce96c8b395ec80f821ac44f457f70dfad4d204c",
+  "size": 514599
 }
